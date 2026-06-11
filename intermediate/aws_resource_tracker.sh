@@ -45,3 +45,6 @@ echo "===== END OF REPORT =====" >> "$OUTPUT_FILE"
 
 # Print a nice success message to your screen
 echo "Report successfully generated at: $OUTPUT_FILE"
+
+# Auto-clean old reports more than 7 days old
+find /home/ubuntu/devops-shell-practice/reports/ -name "aws_report_*.txt" -type f -mtime +7 -delete 
